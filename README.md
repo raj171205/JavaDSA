@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/raj171205/JavaDSA/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/raj171205/JavaDSA/tree/master/0048-rotate-image) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/raj171205/JavaDSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Divide and Conquer
@@ -106,4 +107,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/raj171205/JavaDSA/tree/master/3884-first-matching-character-from-both-ends) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/raj171205/JavaDSA/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/raj171205/JavaDSA/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
