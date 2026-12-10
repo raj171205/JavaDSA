@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/raj171205/JavaDSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/raj171205/JavaDSA/tree/master/0059-spiral-matrix-ii) |
 | [0217-contains-duplicate](https://github.com/raj171205/JavaDSA/tree/master/0217-contains-duplicate) |
+| [0643-maximum-average-subarray-i](https://github.com/raj171205/JavaDSA/tree/master/0643-maximum-average-subarray-i) |
 | [0867-transpose-matrix](https://github.com/raj171205/JavaDSA/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/raj171205/JavaDSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1748-sum-of-unique-elements](https://github.com/raj171205/JavaDSA/tree/master/1748-sum-of-unique-elements) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/raj171205/JavaDSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/raj171205/JavaDSA/tree/master/0643-maximum-average-subarray-i) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/raj171205/JavaDSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Stack
 |  |
