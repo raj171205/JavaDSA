@@ -6,8 +6,7 @@ class Solution {
         for(int i=0;i<k;i++){
         sum = sum + arr[i];
         }
-        // maxi = Math.max(sum,maxi);
-        maxi = sum;
+        maxi = Math.max(sum,maxi);
 
         int j=k;
       
