@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/raj171205/JavaDSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0389-find-the-difference](https://github.com/raj171205/JavaDSA/tree/master/0389-find-the-difference) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/raj171205/JavaDSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1844-replace-all-digits-with-characters](https://github.com/raj171205/JavaDSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2351-first-letter-to-appear-twice](https://github.com/raj171205/JavaDSA/tree/master/2351-first-letter-to-appear-twice) |
 | [3884-first-matching-character-from-both-ends](https://github.com/raj171205/JavaDSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
